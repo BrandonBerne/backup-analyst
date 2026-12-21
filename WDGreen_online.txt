@@ -1,0 +1,5 @@
+select disk 2
+online disk
+attributes disk clear readonly
+select partition 1
+assign letter=E

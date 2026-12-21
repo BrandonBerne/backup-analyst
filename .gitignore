@@ -1,0 +1,21 @@
+# Credentials & secrets
+gmail_cred.xml
+*.xml
+.env
+
+# Generated runtime state & logs
+wd_status.js
+Logs/
+*.log
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Windows / OS metadata
+*.lnk
+Thumbs.db
+Desktop.ini
+.DS_Store
