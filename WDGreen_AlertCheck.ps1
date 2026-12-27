@@ -69,7 +69,7 @@ function Get-WDGreenHealth {
         $runDate = $latest.LastWriteTime
     }
 
-    $statusLine = $content | Where-Object { $_ -like "STATUS:*" } | Select-Object -First 1
+    $statusLine = ($content | Where-Object { $_.TrimStart() -like "STATUS:*" } | Select-Object -First 1) ; if ($statusLine) { $statusLine = $statusLine.TrimStart() }
     if (-not $statusLine) {
         $statusLine = "STATUS: UNKNOWN (no STATUS line found)"
     }
